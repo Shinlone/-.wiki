@@ -12,3 +12,6 @@ https://github.com/hongyangAndroid/FlowLayout
 
 ## 插件式换肤框架
 https://github.com/hongyangAndroid/ChangeSkin
+
+## Android Banner
+https://github.com/youth5201314/banner
